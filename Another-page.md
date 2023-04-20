@@ -13,3 +13,7 @@ woo!
 
 
 asdasdasd
+
+```javascript
+var hej = "da";
+```
