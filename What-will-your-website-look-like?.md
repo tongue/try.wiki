@@ -38,6 +38,8 @@ Paragraph - By the same illusion which lifts the horizon of the sea to the level
 
 Paragraph - By the same illusion which lifts the horizon of the sea to the level of the spectator on a hillside, the sable cloud beneath was dished out, and the car seemed to float in the middle of an immense dark sphere, whose upper half was strewn with silver. in the clouds.
 
+> This is a quote from someone extraordinary.
+
 #### Headline 4
 
 Paragraph - By the same illusion which lifts the horizon of the sea to the level of the spectator on a hillside, the sable cloud beneath was dished out, and the car seemed to float in the middle of an immense dark sphere, whose upper half was strewn with silver. in the clouds.
