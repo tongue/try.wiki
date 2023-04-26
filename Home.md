@@ -1,5 +1,8 @@
-Welcome to the try wiki!
+# Resources for Developers,by Developers
 
-Update!
+**Lead - By the same illusion which lifts the horizon of the sea to the level of the spectator on a hillside, the sable cloud beneath was dished out, and the car seemed to float in the middle of an immense dark sphere, whose upper half was strewn with silver.**
 
-Hepp!
+## Featured Articles
+
+### [Web APIs](web-apis)
+The Performance API is a group of standards used to measure the performance of web applications.
