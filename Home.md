@@ -4,14 +4,14 @@
 
 ## Featured Articles
 
-### [Web APIs](web-apis)
+### [Web APIs](#web-apis)
 The Performance API is a group of standards used to measure the performance of web applications.
 
-### [Web APIs](web-apis)
+### [Web APIs](#web-apis)
 The Performance API is a group of standards used to measure the performance of web applications.
 
-### [Web APIs](web-apis)
+### [Web APIs](#web-apis)
 The Performance API is a group of standards used to measure the performance of web applications.
 
-### [Web APIs](web-apis)
+### [Web APIs](#web-apis)
 The Performance API is a group of standards used to measure the performance of web applications.
