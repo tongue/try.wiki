@@ -4,14 +4,14 @@
 
 ## Featured Articles
 
-### [Web APIs](https://test.com#web-apis)
+### [Web APIs](https://github.com/tongue/try/wiki/What-will-your-website-look-like%3F)
 The Performance API is a group of standards used to measure the performance of web applications.
 
-### [Web APIs](https://test.com#web-apis)
+### [Web APIs](https://github.com/tongue/try/wiki/What-will-your-website-look-like%3F)
 The Performance API is a group of standards used to measure the performance of web applications.
 
-### [Web APIs](https://test.com#web-apis)
+### [Web APIs](https://github.com/tongue/try/wiki/What-will-your-website-look-like%3F)
 The Performance API is a group of standards used to measure the performance of web applications.
 
-### [Web APIs](https://test.com#web-apis)
+### [Web APIs](https://github.com/tongue/try/wiki/What-will-your-website-look-like%3F)
 The Performance API is a group of standards used to measure the performance of web applications.
